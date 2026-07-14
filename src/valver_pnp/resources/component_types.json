@@ -1,0 +1,11 @@
+[
+  "LED_TOP_VIEW",
+  "LED_SIDE_VIEW",
+  "RESISTOR",
+  "CAPACITOR",
+  "DIODE",
+  "IC",
+  "CONNECTOR",
+  "TEST_POINT",
+  "CUSTOM"
+]

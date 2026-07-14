@@ -1,0 +1,36 @@
+{
+  "neoden_yy1_experimental": {
+    "name": "NeoDen YY1 Experimental",
+    "experimental": true,
+    "delimiter": ",",
+    "decimal_separator": ".",
+    "encoding": "utf-8",
+    "warning": "Este formato es experimental. Verifique el archivo utilizando la función Step de la NeoDen antes de ejecutar un montaje automático.",
+    "columns": [
+      {
+        "header": "Designator",
+        "field": "designator"
+      },
+      {
+        "header": "Comment",
+        "field": "value"
+      },
+      {
+        "header": "Footprint",
+        "field": "footprint"
+      },
+      {
+        "header": "Mid X",
+        "field": "x_mm"
+      },
+      {
+        "header": "Mid Y",
+        "field": "y_mm"
+      },
+      {
+        "header": "Rotation",
+        "field": "rotation_deg"
+      }
+    ]
+  }
+}
