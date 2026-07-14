@@ -1,0 +1,81 @@
+[
+  {
+    "id": "CN030",
+    "outer_diameter_mm": 0.6,
+    "inner_diameter_mm": 0.3,
+    "source": "NeoDen",
+    "status": "machine_recommendation",
+    "recommended_for": "0201"
+  },
+  {
+    "id": "CN040",
+    "outer_diameter_mm": 0.8,
+    "inner_diameter_mm": 0.4,
+    "source": "NeoDen",
+    "status": "machine_recommendation",
+    "recommended_for": "0402"
+  },
+  {
+    "id": "CN065",
+    "outer_diameter_mm": 1.0,
+    "inner_diameter_mm": 0.7,
+    "source": "NeoDen",
+    "status": "machine_recommendation",
+    "recommended_for": "0402 y 0603"
+  },
+  {
+    "id": "CN100",
+    "outer_diameter_mm": 1.8,
+    "inner_diameter_mm": 1.0,
+    "source": "NeoDen",
+    "status": "machine_recommendation",
+    "recommended_for": "0805, diodos, 1206 y 1210"
+  },
+  {
+    "id": "CN140",
+    "outer_diameter_mm": 2.0,
+    "inner_diameter_mm": 1.4,
+    "source": "NeoDen",
+    "status": "machine_recommendation_not_validated_for_nichia",
+    "recommended_for": "1206, 1210, 1812, 2010, SOT23 y LED 5050"
+  },
+  {
+    "id": "CN220",
+    "outer_diameter_mm": 3.6,
+    "inner_diameter_mm": 2.2,
+    "source": "NeoDen",
+    "status": "machine_recommendation",
+    "recommended_for": "SOP, SOT89, SOT223 y TO252"
+  },
+  {
+    "id": "CN400",
+    "outer_diameter_mm": 5.0,
+    "inner_diameter_mm": 4.0,
+    "source": "NeoDen",
+    "status": "machine_recommendation",
+    "recommended_for": "IC 5 a 12 mm"
+  },
+  {
+    "id": "CN750",
+    "outer_diameter_mm": 9.0,
+    "inner_diameter_mm": 7.5,
+    "source": "NeoDen",
+    "status": "machine_recommendation",
+    "recommended_for": "IC superiores a 12 mm"
+  },
+  {
+    "id": "CUSTOM_LED_NSSW146",
+    "type": "custom",
+    "status": "requiere fabricación o validación",
+    "approx_aperture_mm": 1.4,
+    "approx_outer_surface_mm": "2.0 x 1.4",
+    "component": "NSSW146AT-V1"
+  },
+  {
+    "id": "CUSTOM_LED_NSSW088",
+    "type": "custom",
+    "status": "requiere diseño y validación",
+    "component": "NSSW088BT",
+    "observation": "no tocar ventana óptica lateral"
+  }
+]

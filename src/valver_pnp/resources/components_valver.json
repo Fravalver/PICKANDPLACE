@@ -1,0 +1,364 @@
+[
+  {
+    "id": "nichia-nssw146at-v1",
+    "name": "Nichia NSSW146AT-V1",
+    "manufacturer": "Nichia",
+    "manufacturer_part_number": "NSSW146AT-V1",
+    "aliases": [
+      "NSSW146AT-V1"
+    ],
+    "component_type": "LED_TOP_VIEW",
+    "footprint": "NICHIA_NSSW146A",
+    "package_length_mm": 2.2,
+    "package_width_mm": 1.4,
+    "package_height_mm": 0.7,
+    "polarity_required": true,
+    "polarity_marker": "Cathode mark",
+    "tape_width_mm": 8.0,
+    "tape_pitch_mm": 4.0,
+    "component_pitch_mm": 4.0,
+    "reel_quantity": 4500,
+    "default_recognition_mode": 3,
+    "default_mount_speed_percent": 50,
+    "datasheet_filename": "NSSW146AT-V1-E(5670G)Luminous Intensity.pdf",
+    "default_nozzle": "CUSTOM_LED_NSSW146",
+    "alternative_nozzles": [
+      "CN140_REQUIRES_TEST",
+      "YX01_REQUIRES_TEST"
+    ],
+    "nozzle_status": "CUSTOM_REQUIRED",
+    "nozzle_validation_required": true,
+    "notes": "Mostrar marca de cátodo, flecha de polaridad, orientación en cinta, rotación y estado de boquilla.",
+    "warnings": [
+      "La resina emisora del LED es blanda. Una boquilla demasiado pequeña o una presión excesiva puede dañar la superficie emisora. Validar vacío, presión, altura y geometría de la boquilla antes de producción."
+    ]
+  },
+  {
+    "id": "nichia-nssw088bt",
+    "name": "Nichia NSSW088BT",
+    "manufacturer": "Nichia",
+    "manufacturer_part_number": "NSSW088BT",
+    "aliases": [
+      "NSSW088BT"
+    ],
+    "component_type": "LED_SIDE_VIEW",
+    "footprint": "NICHIA_NSSW088B_SIDE_VIEW",
+    "package_length_mm": 3.5,
+    "package_width_mm": 1.4,
+    "package_height_mm": 1.2,
+    "polarity_required": true,
+    "polarity_marker": "Cathode mark",
+    "tape_width_mm": 12.0,
+    "tape_pitch_mm": 4.0,
+    "component_pitch_mm": 4.0,
+    "reel_quantity": 3000,
+    "default_recognition_mode": 3,
+    "default_mount_speed_percent": 40,
+    "datasheet_filename": "NSSW088BT-E(6977E) (1).pdf",
+    "default_nozzle": "CUSTOM_LED_NSSW088",
+    "alternative_nozzles": [
+      "CN140_REQUIRES_TEST",
+      "CN220_REQUIRES_TEST",
+      "YX01_REQUIRES_TEST"
+    ],
+    "nozzle_status": "CUSTOM_REQUIRED",
+    "nozzle_validation_required": true,
+    "notes": "Diferenciar dirección de emisión, cátodo, ánodo, eje longitudinal, rotación del cuerpo y sentido del feeder.",
+    "warnings": [
+      "LED de emisión lateral. Verificar que la boquilla recoja el componente por una superficie estable sin tocar la ventana óptica. Confirmar rotación, cátodo, altura de recogida y sentido de alimentación antes de producción."
+    ]
+  },
+  {
+    "id": "panasonic-erj2r",
+    "name": "Panasonic ERJ2R 0402",
+    "manufacturer": "Panasonic",
+    "manufacturer_part_number": "ERJ2R",
+    "aliases": [
+      "ERJ2R",
+      "Panasonic ERJ 0402"
+    ],
+    "component_type": "RESISTOR",
+    "value": "editable",
+    "footprint": "0402",
+    "package_length_mm": 1.0,
+    "package_width_mm": 0.5,
+    "package_height_mm": 0.35,
+    "polarity_required": false,
+    "tape_pitch_mm": 2.0,
+    "default_nozzle": "CN040",
+    "alternative_nozzles": [
+      "CN065"
+    ],
+    "nozzle_status": "PROVISIONAL",
+    "nozzle_validation_required": true,
+    "default_recognition_mode": 3,
+    "default_mount_speed_percent": 60,
+    "notes": "Valor editable; MPN exacto y decodificación Panasonic opcional."
+  },
+  {
+    "id": "panasonic-erj2rk",
+    "name": "Panasonic ERJ2RK 0402",
+    "manufacturer": "Panasonic",
+    "manufacturer_part_number": "ERJ2RK",
+    "aliases": [
+      "ERJ2RK",
+      "Panasonic ERJ 0402"
+    ],
+    "component_type": "RESISTOR",
+    "value": "editable",
+    "footprint": "0402",
+    "package_length_mm": 1.0,
+    "package_width_mm": 0.5,
+    "package_height_mm": 0.35,
+    "polarity_required": false,
+    "tape_pitch_mm": 2.0,
+    "default_nozzle": "CN040",
+    "alternative_nozzles": [
+      "CN065"
+    ],
+    "nozzle_status": "PROVISIONAL",
+    "nozzle_validation_required": true,
+    "default_recognition_mode": 3,
+    "default_mount_speed_percent": 60,
+    "notes": "Valor editable; MPN exacto y decodificación Panasonic opcional."
+  },
+  {
+    "id": "panasonic-erj2rc",
+    "name": "Panasonic ERJ2RC 0402",
+    "manufacturer": "Panasonic",
+    "manufacturer_part_number": "ERJ2RC",
+    "aliases": [
+      "ERJ2RC",
+      "Panasonic ERJ 0402"
+    ],
+    "component_type": "RESISTOR",
+    "value": "editable",
+    "footprint": "0402",
+    "package_length_mm": 1.0,
+    "package_width_mm": 0.5,
+    "package_height_mm": 0.35,
+    "polarity_required": false,
+    "tape_pitch_mm": 2.0,
+    "default_nozzle": "CN040",
+    "alternative_nozzles": [
+      "CN065"
+    ],
+    "nozzle_status": "PROVISIONAL",
+    "nozzle_validation_required": true,
+    "default_recognition_mode": 3,
+    "default_mount_speed_percent": 60,
+    "notes": "Valor editable; MPN exacto y decodificación Panasonic opcional."
+  },
+  {
+    "id": "panasonic-erj3r",
+    "name": "Panasonic ERJ3R 0603",
+    "manufacturer": "Panasonic",
+    "manufacturer_part_number": "ERJ3R",
+    "aliases": [
+      "ERJ3R",
+      "Panasonic ERJ 0603"
+    ],
+    "component_type": "RESISTOR",
+    "value": "editable",
+    "footprint": "0603",
+    "package_length_mm": 1.6,
+    "package_width_mm": 0.8,
+    "package_height_mm": 0.45,
+    "polarity_required": false,
+    "tape_pitch_mm": 4.0,
+    "default_nozzle": "CN065",
+    "alternative_nozzles": [
+      "CN100"
+    ],
+    "nozzle_status": "PROVISIONAL",
+    "nozzle_validation_required": true,
+    "default_recognition_mode": 3,
+    "default_mount_speed_percent": 65
+  },
+  {
+    "id": "panasonic-erj3rb",
+    "name": "Panasonic ERJ3RB 0603",
+    "manufacturer": "Panasonic",
+    "manufacturer_part_number": "ERJ3RB",
+    "aliases": [
+      "ERJ3RB",
+      "Panasonic ERJ 0603"
+    ],
+    "component_type": "RESISTOR",
+    "value": "editable",
+    "footprint": "0603",
+    "package_length_mm": 1.6,
+    "package_width_mm": 0.8,
+    "package_height_mm": 0.45,
+    "polarity_required": false,
+    "tape_pitch_mm": 4.0,
+    "default_nozzle": "CN065",
+    "alternative_nozzles": [
+      "CN100"
+    ],
+    "nozzle_status": "PROVISIONAL",
+    "nozzle_validation_required": true,
+    "default_recognition_mode": 3,
+    "default_mount_speed_percent": 65
+  },
+  {
+    "id": "panasonic-erj3re",
+    "name": "Panasonic ERJ3RE 0603",
+    "manufacturer": "Panasonic",
+    "manufacturer_part_number": "ERJ3RE",
+    "aliases": [
+      "ERJ3RE",
+      "Panasonic ERJ 0603"
+    ],
+    "component_type": "RESISTOR",
+    "value": "editable",
+    "footprint": "0603",
+    "package_length_mm": 1.6,
+    "package_width_mm": 0.8,
+    "package_height_mm": 0.45,
+    "polarity_required": false,
+    "tape_pitch_mm": 4.0,
+    "default_nozzle": "CN065",
+    "alternative_nozzles": [
+      "CN100"
+    ],
+    "nozzle_status": "PROVISIONAL",
+    "nozzle_validation_required": true,
+    "default_recognition_mode": 3,
+    "default_mount_speed_percent": 65
+  },
+  {
+    "id": "panasonic-erj3ek",
+    "name": "Panasonic ERJ3EK 0603",
+    "manufacturer": "Panasonic",
+    "manufacturer_part_number": "ERJ3EK",
+    "aliases": [
+      "ERJ3EK",
+      "Panasonic ERJ 0603"
+    ],
+    "component_type": "RESISTOR",
+    "value": "editable",
+    "footprint": "0603",
+    "package_length_mm": 1.6,
+    "package_width_mm": 0.8,
+    "package_height_mm": 0.45,
+    "polarity_required": false,
+    "tape_pitch_mm": 4.0,
+    "default_nozzle": "CN065",
+    "alternative_nozzles": [
+      "CN100"
+    ],
+    "nozzle_status": "PROVISIONAL",
+    "nozzle_validation_required": true,
+    "default_recognition_mode": 3,
+    "default_mount_speed_percent": 65
+  },
+  {
+    "id": "panasonic-erj6r",
+    "name": "Panasonic ERJ6R 0805",
+    "manufacturer": "Panasonic",
+    "manufacturer_part_number": "ERJ6R",
+    "aliases": [
+      "ERJ6R",
+      "Panasonic ERJ 0805"
+    ],
+    "component_type": "RESISTOR",
+    "value": "editable",
+    "footprint": "0805",
+    "package_length_mm": 2.0,
+    "package_width_mm": 1.25,
+    "package_height_mm": 0.6,
+    "polarity_required": false,
+    "tape_pitch_mm": 4.0,
+    "default_nozzle": "CN100",
+    "alternative_nozzles": [
+      "CN065",
+      "CN140"
+    ],
+    "nozzle_status": "PROVISIONAL",
+    "nozzle_validation_required": true,
+    "default_recognition_mode": 3,
+    "default_mount_speed_percent": 65
+  },
+  {
+    "id": "panasonic-erj6rb",
+    "name": "Panasonic ERJ6RB 0805",
+    "manufacturer": "Panasonic",
+    "manufacturer_part_number": "ERJ6RB",
+    "aliases": [
+      "ERJ6RB",
+      "Panasonic ERJ 0805"
+    ],
+    "component_type": "RESISTOR",
+    "value": "editable",
+    "footprint": "0805",
+    "package_length_mm": 2.0,
+    "package_width_mm": 1.25,
+    "package_height_mm": 0.6,
+    "polarity_required": false,
+    "tape_pitch_mm": 4.0,
+    "default_nozzle": "CN100",
+    "alternative_nozzles": [
+      "CN065",
+      "CN140"
+    ],
+    "nozzle_status": "PROVISIONAL",
+    "nozzle_validation_required": true,
+    "default_recognition_mode": 3,
+    "default_mount_speed_percent": 65
+  },
+  {
+    "id": "panasonic-erj6re",
+    "name": "Panasonic ERJ6RE 0805",
+    "manufacturer": "Panasonic",
+    "manufacturer_part_number": "ERJ6RE",
+    "aliases": [
+      "ERJ6RE",
+      "Panasonic ERJ 0805"
+    ],
+    "component_type": "RESISTOR",
+    "value": "editable",
+    "footprint": "0805",
+    "package_length_mm": 2.0,
+    "package_width_mm": 1.25,
+    "package_height_mm": 0.6,
+    "polarity_required": false,
+    "tape_pitch_mm": 4.0,
+    "default_nozzle": "CN100",
+    "alternative_nozzles": [
+      "CN065",
+      "CN140"
+    ],
+    "nozzle_status": "PROVISIONAL",
+    "nozzle_validation_required": true,
+    "default_recognition_mode": 3,
+    "default_mount_speed_percent": 65
+  },
+  {
+    "id": "panasonic-erj6en",
+    "name": "Panasonic ERJ6EN 0805",
+    "manufacturer": "Panasonic",
+    "manufacturer_part_number": "ERJ6EN",
+    "aliases": [
+      "ERJ6EN",
+      "Panasonic ERJ 0805"
+    ],
+    "component_type": "RESISTOR",
+    "value": "editable",
+    "footprint": "0805",
+    "package_length_mm": 2.0,
+    "package_width_mm": 1.25,
+    "package_height_mm": 0.6,
+    "polarity_required": false,
+    "tape_pitch_mm": 4.0,
+    "default_nozzle": "CN100",
+    "alternative_nozzles": [
+      "CN065",
+      "CN140"
+    ],
+    "nozzle_status": "PROVISIONAL",
+    "nozzle_validation_required": true,
+    "default_recognition_mode": 3,
+    "default_mount_speed_percent": 65
+  }
+]
